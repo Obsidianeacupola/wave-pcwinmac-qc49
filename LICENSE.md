@@ -1,4 +1,4 @@
-# 
+# Principal Wave scripts para Mac OS | VIP Wave scripts para PC Windows. Con división de PDF y marca personalizada — optimizado para el máximo rendimiento en cada plataforma.
 
 
 
